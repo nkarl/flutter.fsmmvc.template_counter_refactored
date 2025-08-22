@@ -3,7 +3,8 @@ library;
 
 import 'dart:collection';
 import 'package:flutter/foundation.dart';
-import 'package:fsm_counter_app/core/contracts.dart';
+
+import '../contracts/invariants.dart';
 
 M _identity<M>(M _, M next) => next;
 

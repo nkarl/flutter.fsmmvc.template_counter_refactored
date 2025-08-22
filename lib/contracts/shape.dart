@@ -1,5 +1,14 @@
-/// lib/core/kernel.dart
+/// lib/core/contracts.dart
 library;
+
+/// List
+/// - Do not mutate inputs a or b.
+/// - Do not perform I/O inside concat/empty.
+List<T> empty<T>() => List<T>.empty(growable: false);
+// Combine (concat, returns a fresh immutable list)
+List<T> concat<T>(final List<T> a, final List<T> b) {
+  return List<T>.unmodifiable([...a, ...b]);
+}
 
 /// Update: pure, deterministic state transition.
 /// Law: ∀m,e. update(m,e) is referentially transparent.

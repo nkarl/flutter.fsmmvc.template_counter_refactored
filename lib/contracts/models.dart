@@ -9,7 +9,4 @@ final class Counter {
 final class AppModel {
   final Counter? counter;
   const AppModel({this.counter});
-
-  AppModel copyWith({Counter? counter}) =>
-      AppModel(counter: counter ?? this.counter);
 }

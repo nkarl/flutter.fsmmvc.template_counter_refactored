@@ -1,7 +1,7 @@
-import '../core/contracts.dart';
+import '../contracts/invariants.dart';
+import '../contracts/event.dart';
+import '../contracts/model.dart';
 import '../edge/effects.dart';
-import 'event.dart';
-import 'model.dart';
 
 AppModel appUpdate(AppModel m, AppEvent e) {
   final c = m.counter ?? const Counter(0);

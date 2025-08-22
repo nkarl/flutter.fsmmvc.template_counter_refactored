@@ -3,9 +3,9 @@ library;
 
 import 'package:flutter/material.dart';
 
-import '../app/controller.dart';
-import '../app/event.dart';
-import '../app/model.dart';
+import '../contracts/event.dart';
+import '../contracts/model.dart';
+import '../engine/controller.dart';
 import '../edge/effects.dart';
 
 class MyHomePage extends StatefulWidget {

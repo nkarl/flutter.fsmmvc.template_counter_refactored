@@ -1,33 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:fsm_counter_app/app/event.dart';
-import 'package:fsm_counter_app/edge/effects.dart';
 
-import 'app/controller.dart';
-import 'app/model.dart';
-import 'app/updater.dart';
+import 'contracts/event.dart';
+import 'contracts/model.dart';
+import 'engine/controller.dart';
+import 'engine/updater.dart';
 import 'edge/activator.dart';
+import 'edge/effects.dart';
 import 'view/home.dart';
 
 void main() {
-  Future<void> activateForApp(
-    List<Effect> fx, {
-    void Function(AppEvent e)? enqueue,
-  }) {
-    return activate(
-      fx,
-      enqueue: (enqueue == null)
-          ? null
-          : (obj) {
-              if (obj is AppEvent) enqueue(obj);
-            },
-    );
-  }
-
-  final controller = Controller(
+  final controller = Controller<AppModel, AppEvent, Effect>(
     initial: const AppModel(counter: null), // start local; not promoted
     update: appUpdate,
     compose: appCompose,
-    activate: activateForApp,
+    activate: activate,
     queued: false,
   );
   runApp(MyApp(controller: controller));

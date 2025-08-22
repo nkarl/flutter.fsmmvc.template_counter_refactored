@@ -1,3 +1,6 @@
+/// lib/controller/updater.dart
+library;
+ 
 import '../contracts/shape.dart';
 import '../contracts/events.dart';
 import '../contracts/models.dart';

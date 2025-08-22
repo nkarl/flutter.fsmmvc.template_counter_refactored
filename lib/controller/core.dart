@@ -1,4 +1,4 @@
-/// lib/app/controller.dart
+/// lib/controller/core.dart
 library;
 
 import 'dart:collection';

@@ -1,4 +1,4 @@
-/// lib/core/contracts.dart
+/// lib/contracts/shape.dart
 library;
 
 /// List

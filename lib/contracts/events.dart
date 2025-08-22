@@ -1,3 +1,6 @@
+/// lib/contracts/events.dart
+library;
+
 sealed class AppEvent {
   const AppEvent();
 }

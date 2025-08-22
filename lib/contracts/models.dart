@@ -1,3 +1,6 @@
+/// lib/contracts/models.dart
+library;
+
 final class Counter {
   final int value;
   const Counter(this.value);

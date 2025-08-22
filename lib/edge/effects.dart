@@ -1,3 +1,4 @@
+/// lib/edge/effects.dart
 /// Contains the flat sum type of effects used in the app.
 library;
 

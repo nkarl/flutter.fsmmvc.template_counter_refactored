@@ -1,3 +1,6 @@
+/// lib/edge/activators.dart
+library;
+
 import 'effects.dart';
 
 typedef Enqueue<E> = void Function(E event);

@@ -1,6 +1,6 @@
-import '../contracts/invariants.dart';
-import '../contracts/event.dart';
-import '../contracts/model.dart';
+import '../contracts/shape.dart';
+import '../contracts/events.dart';
+import '../contracts/models.dart';
 import '../edge/effects.dart';
 
 AppModel appUpdate(AppModel m, AppEvent e) {

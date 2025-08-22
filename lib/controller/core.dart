@@ -4,7 +4,7 @@ library;
 import 'dart:collection';
 import 'package:flutter/foundation.dart';
 
-import '../contracts/invariants.dart';
+import '../contracts/shape.dart';
 
 M _identity<M>(M _, M next) => next;
 

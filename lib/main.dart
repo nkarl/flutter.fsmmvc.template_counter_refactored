@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import 'contracts/event.dart';
-import 'contracts/model.dart';
-import 'engine/controller.dart';
-import 'engine/updater.dart';
+import 'contracts/events.dart';
+import 'contracts/models.dart';
+import 'controller/core.dart';
+import 'controller/updater.dart';
 import 'edge/activator.dart';
 import 'edge/effects.dart';
 import 'view/home.dart';
